@@ -28,10 +28,10 @@
 <main>
 <nav><a href="#privacidad">Política de privacidad</a><a href="#terminos">Términos y condiciones</a></nav>
 <h1 id="privacidad">Política de privacidad de PuntoTango</h1>
-<p>Última actualización: 1 de diciembre de 2026</p>
+<p>Última actualización: 18 de diciembre de 2026</p>
 <p>PuntoTango es una app gratuita con la agenda de milongas de La Plata y alrededores. Esta política explica qué datos usamos, para qué, con quién los compartimos y cómo podés borrarlos. Está escrita para que se entienda: si algo no queda claro, escribinos.</p>
 <h2 id="quien-es-responsable">Quién es responsable</h2>
-<p>El responsable del tratamiento de los datos de PuntoTango es DEVCEN, con domicilio en Santagada 1032, Coronel Dorrego, provincia de Buenos Aires, Argentina. Contacto para temas de privacidad: presupuestos@dev-cen.com.</p>
+<p>El responsable del tratamiento de los datos de PuntoTango es DEVCEN, con domicilio en Santagada 1032, Coronel Dorrego, provincia de Buenos Aires, Argentina. Contacto para temas de privacidad: info@dev-cen.com.</p>
 <h2 id="que-datos-usamos">Qué datos usamos</h2>
 <p><strong>Si sos milonguero/a, no tenés cuenta ni nos das ningún dato.</strong> Mirás la agenda sin registrarte. Cuando tocás <strong>Reservar por WhatsApp</strong>, se abre WhatsApp con el número del organizador: esa conversación es entre vos y el organizador, y PuntoTango no la ve ni la guarda.</p>
 <p><strong>Si sos organizador/a</strong> (solo pueden ingresar los mails que habilitamos nosotros; no hay alta abierta):</p>
@@ -44,7 +44,9 @@
 </ul>
 <p><strong>Si activás los avisos:</strong></p>
 <ul>
-<li>Un <strong>identificador del dispositivo para notificaciones</strong> (token de Expo), la plataforma (iOS o Android) y si querés recibir los avisos de milongas nuevas. Si no tenés sesión de organizador/a, ese identificador es <strong>anónimo</strong>: no está vinculado a ningún nombre ni email. Si tenés sesión, queda vinculado a tu cuenta.</li>
+<li><strong>En la app:</strong> un <strong>identificador del dispositivo para notificaciones</strong> (token de Expo), la plataforma (iOS o Android) y si querés recibir los avisos de milongas nuevas.</li>
+<li><strong>En la versión web:</strong> la <strong>suscripción de tu navegador</strong>, que es la dirección que le asigna a tu navegador su servicio de avisos y dos claves para cifrar lo que te mandamos, junto con si querés recibir los avisos de milongas nuevas y la fecha de la última actualización. El navegador la crea recién cuando tocás <strong>Activar avisos</strong> y le das permiso; antes no guardamos nada.</li>
+<li>En los dos casos, si no tenés sesión de organizador/a, ese dato es <strong>anónimo</strong>: no está vinculado a ningún nombre ni email. Si tenés sesión, queda vinculado a tu cuenta, y si la cerrás vuelve a quedar anónimo.</li>
 </ul>
 <p><strong>En tu teléfono</strong> guardamos tu sesión de organizador/a, tus preferencias de avisos y, mientras cargás un evento, un borrador que no sale de tu dispositivo hasta que lo guardás.</p>
 <p><strong>En la versión web</strong> (puntotango.dev-cen.com) mirar la agenda tampoco requiere cuenta. Tu navegador guarda en tu dispositivo la última agenda que viste y si cerraste la ayuda para agregarla a la pantalla de inicio. Si sos organizador/a, podés ingresar con los mismos datos que en la app, y el navegador guarda además tu sesión y los borradores de los eventos que estés cargando. <strong>En una computadora compartida, cerrá sesión al terminar:</strong> los borradores que no guardaste quedan en ese navegador. Todo lo guardado se borra desde los ajustes del navegador (datos del sitio).</p>
@@ -63,25 +65,27 @@
 <li><strong>Supabase</strong>: base de datos, cuentas, almacenamiento de fotos y funciones del servidor. Los datos se guardan en servidores ubicados en San Pablo, Brasil.</li>
 <li><strong>Google</strong>: para ingresar con tu cuenta de Google (solo organizadores).</li>
 <li><strong>Resend</strong>: para enviarte el código de ingreso por email (solo organizadores).</li>
-<li><strong>Expo</strong>: para distribuir las actualizaciones de la app y, junto con <strong>Apple</strong> y <strong>Google</strong> (sus servicios de notificaciones), para entregar los avisos en tu teléfono. Cuando la app busca una actualización, Expo recibe la dirección IP, la plataforma, la versión de la app y un identificador aleatorio de la instalación, que no está vinculado a tu nombre ni a tu email.</li>
+<li><strong>Expo</strong>: para distribuir las actualizaciones de la app y, junto con <strong>Apple</strong> y <strong>Google</strong> (sus servicios de notificaciones), para entregar los avisos de la app en tu teléfono. Cuando la app busca una actualización, Expo recibe la dirección IP, la plataforma, la versión de la app y un identificador aleatorio de la instalación, que no está vinculado a tu nombre ni a tu email.</li>
+<li><strong>El servicio de avisos de tu navegador</strong> (<strong>Google</strong>, <strong>Mozilla</strong>, <strong>Apple</strong> o <strong>Microsoft</strong>, según el navegador que uses): entrega los avisos de la versión web, que no pasan por Expo. Le mandamos el aviso cifrado a la dirección de tu suscripción y ese servicio se lo hace llegar a tu navegador. Solo les enviamos a esos cuatro servicios.</li>
 <li><strong>OpenStreetMap</strong>: muestra el mapa cuando un organizador marca dónde queda un lugar. Recibe, como cualquier sitio web, la dirección IP del dispositivo que carga el mapa.</li>
 <li><strong>Cloudflare</strong>: aloja la versión web. Recibe, como cualquier servidor web, la dirección IP, el navegador y las páginas que pedís.</li>
 </ul>
 <p>Lo que es público (eventos, fotos, nombre de organizador/a y WhatsApp para reservas) lo puede ver cualquiera que use la app o reciba un evento compartido. Fuera de eso, solo compartimos datos si una autoridad competente nos lo exige por ley.</p>
 <h2 id="cuanto-tiempo-los-guardamos">Cuánto tiempo los guardamos</h2>
-<p>Mientras tengas la cuenta de organizador/a. Si la eliminás, borramos tu perfil, tus eventos y las fotos que subiste, tu identificador de notificaciones y tu cuenta de ingreso. El identificador anónimo de avisos se borra cuando desactivás los avisos o desinstalás la app y deja de ser válido. Las copias de seguridad del proveedor pueden conservar datos por un tiempo limitado antes de borrarse.</p>
+<p>Mientras tengas la cuenta de organizador/a. Si la eliminás, borramos tu perfil, tus eventos y las fotos que subiste, tu identificador de notificaciones, la suscripción de tu navegador y tu cuenta de ingreso. El identificador anónimo de avisos de la app se borra cuando desactivás los avisos o desinstalás la app y deja de ser válido. En la versión web, cuando le sacás el permiso de notificaciones al sitio, tu navegador da de baja la suscripción y dejás de recibir avisos; nosotros la borramos cuando el servicio de avisos nos informa que ya no existe, y eso pasa la próxima vez que intentamos mandar un aviso, no al instante. Si activaste los avisos sin haber ingresado, esa suscripción es anónima: no la podemos ubicar por tu email. Y si eliminás tu cuenta y dejás los avisos permitidos en ese navegador, la suscripción sigue ahí, pero como anónima, hasta que le saques el permiso al sitio en el navegador. Las copias de seguridad del proveedor pueden conservar datos por un tiempo limitado antes de borrarse.</p>
 <h2 id="tus-derechos-y-como-ejercerlos">Tus derechos y cómo ejercerlos</h2>
 <p>Podés acceder a tus datos, corregirlos, pedir que los borremos y retirar tu consentimiento cuando quieras. Lo más rápido, desde la app:</p>
 <ul>
 <li><strong>Corregir tu nombre, tu foto o tu WhatsApp para reservas:</strong> Perfil.</li>
-<li><strong>Apagar los avisos:</strong> los ajustes de notificaciones del teléfono.</li>
+<li><strong>Apagar los avisos de la app:</strong> los ajustes de notificaciones del teléfono.</li>
+<li><strong>Apagar los avisos de la versión web:</strong> los permisos del sitio en tu navegador (el candado junto a la dirección, o Ajustes &gt; Notificaciones). Bloqueá ahí las notificaciones de puntotango.dev-cen.com.</li>
 <li><strong>Eliminar tu cuenta y tus datos:</strong> mirá la sección siguiente.</li>
 </ul>
-<p>También podés escribirnos a presupuestos@dev-cen.com y respondemos dentro de los 10 días corridos. Si sos de Argentina, la Ley 25.326 de Protección de los Datos Personales te garantiza estos derechos, y la Agencia de Acceso a la Información Pública es el organismo que atiende denuncias e inquietudes sobre el incumplimiento de esas normas. Si vivís en otro país, también te alcanzan las normas de protección de datos de tu lugar de residencia.</p>
+<p>También podés escribirnos a info@dev-cen.com y respondemos dentro de los 10 días corridos. Si sos de Argentina, la Ley 25.326 de Protección de los Datos Personales te garantiza estos derechos, y la Agencia de Acceso a la Información Pública es el organismo que atiende denuncias e inquietudes sobre el incumplimiento de esas normas. Si vivís en otro país, también te alcanzan las normas de protección de datos de tu lugar de residencia.</p>
 <h2 id="como-eliminar-tu-cuenta-y-tus-datos">Cómo eliminar tu cuenta y tus datos</h2>
 <p><strong>Desde la app o la versión web (inmediato):</strong> ingresá como organizador/a, abrí <strong>Perfil</strong>, tocá <strong>Eliminar cuenta</strong> y confirmá. No se puede deshacer.</p>
-<p><strong>Si no podés ingresar:</strong> escribinos a presupuestos@dev-cen.com desde el email de tu cuenta, con el asunto "Eliminar mi cuenta". Verificamos que sea tuyo y la borramos dentro de los 10 días corridos.</p>
-<p><strong>Qué se borra:</strong> tu perfil (nombre, foto, nombre de organizador/a y WhatsApp para reservas), los eventos que cargaste y sus fotos, tu identificador de notificaciones y tu cuenta de ingreso.</p>
+<p><strong>Si no podés ingresar:</strong> escribinos a info@dev-cen.com desde el email de tu cuenta, con el asunto "Eliminar mi cuenta". Verificamos que sea tuyo y la borramos dentro de los 10 días corridos.</p>
+<p><strong>Qué se borra:</strong> tu perfil (nombre, foto, nombre de organizador/a y WhatsApp para reservas), los eventos que cargaste y sus fotos, tu identificador de notificaciones, la suscripción de tu navegador y tu cuenta de ingreso.</p>
 <p><strong>Qué puede quedar:</strong> copias de seguridad del proveedor de base de datos, que se sobrescriben por su ciclo normal. Si la ley nos obliga a conservar algún dato, solo guardamos lo mínimo y por el tiempo exigido.</p>
 <h2 id="menores-de-edad">Menores de edad</h2>
 <p>PuntoTango está pensada para personas mayores de 18 años y no recopilamos a sabiendas datos de menores. Si creés que un menor nos dio datos, escribinos y los borramos.</p>
@@ -90,10 +94,10 @@
 <h2 id="cambios-en-esta-politica">Cambios en esta política</h2>
 <p>Si la cambiamos de forma importante, te avisamos en la app antes de que aplique. La fecha de arriba indica la última versión.</p>
 <h2 id="soporte-y-contacto">Soporte y contacto</h2>
-<p>Para dudas, problemas con la app, reportes de contenido o pedidos sobre tus datos, escribinos a <strong>presupuestos@dev-cen.com</strong>. Respondemos dentro de las 48 horas hábiles (los reportes de contenido, dentro de las 24 horas). También podés usar <strong>Contacto</strong> en la pantalla de inicio de la app (o al final de la agenda en la web) o <strong>Reportar esta milonga</strong> en cada evento.</p>
+<p>Para dudas, problemas con la app, reportes de contenido o pedidos sobre tus datos, escribinos a <strong>info@dev-cen.com</strong>. Respondemos dentro de las 48 horas hábiles (los reportes de contenido, dentro de las 24 horas). También podés usar <strong>Contacto</strong> en la pantalla de inicio de la app (o al final de la agenda en la web) o <strong>Reportar esta milonga</strong> en cada evento.</p>
 <hr>
 <h1 id="terminos">Términos y condiciones de PuntoTango</h1>
-<p>Última actualización: 26 de noviembre de 2026</p>
+<p>Última actualización: 1 de diciembre de 2026</p>
 <p>Al usar PuntoTango aceptás estas condiciones. Son pocas y buscan que la agenda sea útil y confiable para todos.</p>
 <h2 id="que-es-puntotango">Qué es PuntoTango</h2>
 <p>Una agenda gratuita con las milongas de La Plata y alrededores. Los eventos los cargan los organizadores; PuntoTango no organiza los eventos, no vende entradas y no interviene en las reservas ni en los pagos entre vos y el organizador. Las reservas se hacen por WhatsApp directamente con el organizador, y los precios y datos de pago que ves son <strong>informativos</strong>.</p>
@@ -122,7 +126,7 @@
 <h2 id="cambios">Cambios</h2>
 <p>Podemos actualizar estos términos. Si el cambio es importante, te avisamos en la app. Seguir usándola después implica que los aceptás.</p>
 <h2 id="ley-aplicable-y-contacto">Ley aplicable y contacto</h2>
-<p>Estos términos se rigen por las leyes de la República Argentina. Cualquier consulta: presupuestos@dev-cen.com.</p>
+<p>Estos términos se rigen por las leyes de la República Argentina. Cualquier consulta: info@dev-cen.com.</p>
 <footer><p>PuntoTango · app de la agenda de milongas de La Plata y alrededores.</p></footer>
 </main>
 </body>
